@@ -1,11 +1,13 @@
-![alt text](https://github.com/ytuza/MusicaPe/blob/main/app/src/main/res/drawable/aaaa.png?raw=true)
-# Recomendacion Musical 
+# MusicaPe
 
-MusicaPe es una app hecha en Android concetada con el Api de Spotify 
-Recomienda musica a partir de una semilla de maximo 5 artista y 5 canciones
-Cuenta con un buscador de ambos parametros el cual tomara la primera alternativa dada por Spotify
+Proyecto Android en Java que explora las recomendaciones de Spotify a partir de artistas y canciones. La aplicación busca por nombre, toma el primer resultado y usa los elementos seleccionados para solicitar sugerencias.
 
+![Pantalla de búsqueda y recomendaciones en MusicaPe](musicapeIma.png)
 
-![alt text](https://github.com/ytuza/MusicaPe/blob/main/musicapeIma.png?raw=true)
+## Cómo revisar el proyecto
 
-Solo se debe de cambiar el Token en String.xml 
+1. Abre el repositorio en Android Studio. El [archivo de configuración](app/build.gradle) registra el SDK de compilación 30 y un SDK mínimo de 24.
+2. En [MainActivity.java](app/src/main/java/com/example/musicape/MainActivity.java) puedes seguir cómo se realizan las búsquedas y se construye la consulta de recomendaciones.
+3. Para probar una integración autorizada en una copia local, la versión original lee un token de acceso temporal del recurso `token` en `app/src/main/res/values/strings.xml`. Mantén el valor solo en tu copia local.
+
+Spotify restringe el acceso al endpoint de recomendaciones que usa la app. Para ejecutar el flujo completo se necesita una integración con acceso a ese endpoint. [Referencia de Spotify](https://developer.spotify.com/business/documentation/web-api/reference/get-recommendations)
